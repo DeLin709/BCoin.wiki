@@ -1,7 +1,7 @@
-Qiuyu-Daily Digital InfoTechnical Support
+GuTaiBitCoinQuotes InfoTechnical Support
 
 Contact number: +8619115924537
-Contact email: xq45qk@yeah.net
+Contact email: qyp4z2@yeah.net
 
 User registration and use APP privacy agreement
 
